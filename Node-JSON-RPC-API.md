@@ -23,7 +23,7 @@ curl -s -u <user>:<pass> -X POST http://<ip>:<port>/json_rpc -H 'Content-Type: a
 | [`get_status`](Node-JSON-RPC-API#1-get-status)       | Returns status of `bitsumd`.                              |
 
 
-### 6. Get status
+### 1. Get status
 
 #### About
 
@@ -50,7 +50,7 @@ Empty
 | `lower_level_error`                | `string` | Error on lower level (bitsumd for wallet-rpc, etc). |
 | `next_block_effective_median_size` | `uint32` | Created transaction raw size should be less this value, otherwise will not fit in block. |
 
-#### Example 1
+#### Example:
 
 Let's do a regular status request.
 
